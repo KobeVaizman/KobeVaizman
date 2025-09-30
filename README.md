@@ -4,7 +4,7 @@
   <!-- <img src="LINK_TO_SHOPPERAI_LOGO.png" alt="ShopperAI Logo" width="200"/> -->
 </p>
 
-# 👋 Hi, I'm Kobe Vaizman  
+# 👋 Hi, I'm Kobe Vaizman - SiteGuru Web Solutions
 
 🚀 **Full-Stack & Automation Developer** | Founder of [Site Guru IL](https://siteguru.co.il)  
 💡 Expert in Custom CMS, Integrations, Data Engineering, and AI-Powered Platforms  
